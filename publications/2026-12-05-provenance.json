@@ -1,0 +1,36 @@
+{
+  "schema": "aeonimus.public-provenance.v1",
+  "record_date": "2026-12-05",
+  "creator_of_underlying_corpus": "Vanessa Renée Poirier Henize",
+  "master": {
+    "filename": "aeonimus-codex-369-alt.pdf",
+    "bytes": 90007393,
+    "pages": 423,
+    "plates_declared": 369,
+    "sha256": "068cc8d2185fea421b5349220bb80b71941fa3b1dde103a9451c9372e070d468",
+    "distribution": "private; bytes not included"
+  },
+  "research_record": {
+    "repository": "AntagonistArmy/aeonimus-codex",
+    "commit": "a9cfbd468d88c8f0a3796068a267ef633a9b5d80",
+    "path": "publications/2026-12-05-omega-research-record.md",
+    "git_blob": "4bff78ef44e04f7a37a881469f5632c62027fa59"
+  },
+  "publication_pdf": {
+    "filename": "AEONIMUS-Research.pdf",
+    "bytes": 28045,
+    "sha256": "ae06e27c8f74ed781fcc58b1aaec6312759e60b560344b51d69c61cb0c33d1cd",
+    "distribution": "deposit candidate; not yet hosted here"
+  },
+  "rights": {
+    "ownership_assignment": false,
+    "implementation_license_granted": false,
+    "rights_statement": "Rights remain with their respective holders; publication does not assign underlying intellectual property. Existing licenses and applicable law govern."
+  },
+  "external_archive": {
+    "zenodo_doi": null,
+    "software_heritage_id": null,
+    "status": "No independent archival receipt yet; GitHub publication exists."
+  },
+  "verification_scope": "File identity and public repository linkage only; no certification of inventorship, original creation date or scientific claims."
+}
