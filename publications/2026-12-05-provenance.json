@@ -14,13 +14,16 @@
     "repository": "AntagonistArmy/aeonimus-codex",
     "commit": "a9cfbd468d88c8f0a3796068a267ef633a9b5d80",
     "path": "publications/2026-12-05-omega-research-record.md",
-    "git_blob": "4bff78ef44e04f7a37a881469f5632c62027fa59"
+    "git_blob": "4bff78ef44e04f7a37a881469f5632c62027fa59",
+    "authority": "SUPERSEDED_DERIVATIVE_EDITORIAL_MISCLASSIFICATION",
+    "authoritative": false,
+    "scope": "Retained solely to identify the withdrawn derivative; not the original corpus."
   },
   "publication_pdf": {
     "filename": "AEONIMUS-Research.pdf",
     "bytes": 28045,
     "sha256": "ae06e27c8f74ed781fcc58b1aaec6312759e60b560344b51d69c61cb0c33d1cd",
-    "distribution": "deposit candidate; not yet hosted here"
+    "distribution": "Superseded deposit candidate; not approved for deposit under the withdrawn designation; corrected PDF not yet deposited."
   },
   "rights": {
     "ownership_assignment": false,
@@ -32,5 +35,22 @@
     "software_heritage_id": null,
     "status": "No independent archival receipt yet; GitHub publication exists."
   },
-  "verification_scope": "File identity and public repository linkage only; no certification of inventorship, original creation date or scientific claims."
+  "verification_scope": "File identity and public repository linkage only; no certification of inventorship, original creation date or scientific claims.",
+  "current_publication": {
+    "repository": "AntagonistArmy/aeonimus-codex",
+    "commit": "0888eb7b09d676e7ae4a025afa07e8d20ada1162",
+    "path": "publications/2026-12-05-omega-research-record.md",
+    "git_blob": "b6156f7ce704951fd59a144b8ebc9ff340930928",
+    "designation": "FOUNDATIONAL_ARCHITECTURE",
+    "correction_date": "2026-12-14",
+    "relationship_to_master": "Derivative publication describing the corpus, not the original corpus."
+  },
+  "corpus_designation": {
+    "name": "AEONIMUS",
+    "classification": "Foundational architecture",
+    "creator_position": "Architecture of universal operation",
+    "proposal": false,
+    "permission_request": false,
+    "research_project": false
+  }
 }
